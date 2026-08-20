@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Robot Store Academy | Tutorial HTML y CSS</title>
+
+    <!-- Fuente Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Hoja de estilos -->
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================
+            ENCABEZADO
+    =========================== -->
+
+    <header class="hero">
+
+        <div class="hero-texto">
+
+            <h1>🤖 Robot Store Academy</h1>
+
+            <h2>Tutorial de HTML y CSS</h2>
+
+            <p>
+                Aprende los conceptos fundamentales de <strong>HTML</strong> y
+                <strong>CSS</strong> utilizando como ejemplo el desarrollo del proyecto
+                <strong>Robot Store</strong>, una tienda virtual de robots diseñada para
+                poner en práctica la creación de interfaces web modernas, organizadas y
+                visualmente atractivas.
+            </p>
+
+            <a href="#contenido" class="boton">
+                Comenzar Tutorial
+            </a>
+
+        </div>
+
+        <div class="hero-imagen">
+
+            <img src="Imagenes/robot catalogo.png"
+                alt="Catálogo Robot Store">
+
+        </div>
+
+    </header>
+
+    <!-- ==========================
+          CONTENIDO DEL TUTORIAL
+    =========================== -->
+
+    <nav id="contenido" class="indice">
+
+        <h2>📚 Contenido del Tutorial</h2>
+
+        <ol>
+
+            <li><a href="#html">¿Qué es HTML?</a></li>
+
+            <li><a href="#estructura">Estructura básica de HTML</a></li>
+
+            <li><a href="#titulos">Títulos y párrafos</a></li>
+
+            <li><a href="#listas">Listas</a></li>
+
+            <li><a href="#imagenes">Imágenes</a></li>
+
+            <li><a href="#enlaces">Enlaces</a></li>
+
+            <li><a href="#css">¿Qué es CSS?</a></li>
+
+            <li><a href="#conclusion">Conclusión</a></li>
+
+        </ol>
+
+    </nav>
+
+    <main>
+    <section id="html" class="card">
+
+    <div class="texto">
+
+        <h2>💻 ¿Qué es HTML?</h2>
+
+        <p>
+            HTML (<strong>HyperText Markup Language</strong>) es el lenguaje de marcado
+            encargado de estructurar el contenido de una página web. En el proyecto
+            <strong>Robot Store</strong>, HTML permite organizar el encabezado, el menú
+            de navegación, el catálogo de robots, las tarjetas de productos y toda la
+            información que visualiza el usuario.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+<pre><code>
+&lt;header&gt;
+    &lt;h1&gt;Robot Store&lt;/h1&gt;
+&lt;/header&gt;
+
+&lt;nav&gt;
+    &lt;a href="#"&gt;Productos&lt;/a&gt;
+&lt;/nav&gt;
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Alpha.png"
+            alt="Robot Alpha X">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+      ESTRUCTURA HTML
+=========================== -->
+
+<section id="estructura" class="card">
+
+    <div class="texto">
+
+        <h2>📄 Estructura básica de HTML</h2>
+
+        <p>
+            Todo documento HTML comienza con la declaración
+            <strong>&lt;!DOCTYPE html&gt;</strong>. Posteriormente se utilizan las
+            etiquetas <strong>html</strong>, <strong>head</strong> y
+            <strong>body</strong>, las cuales conforman la estructura principal de
+            cualquier página web.
+        </p>
+
+<pre><code>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+&lt;/body&gt;
+
+&lt;/html&gt;
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Explore PRO.png"
+            alt="Robot Explorer Pro">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+    TÍTULOS Y PÁRRAFOS
+=========================== -->
+
+<section id="titulos" class="card">
+
+    <div class="texto">
+
+        <h2>📝 Títulos y párrafos</h2>
+
+        <p>
+            Las etiquetas <strong>h1</strong> hasta <strong>h6</strong> permiten crear
+            títulos jerarquizados, mientras que la etiqueta
+            <strong>p</strong> se utiliza para redactar párrafos que organizan la
+            información de forma clara y ordenada.
+        </p>
+
+<pre><code>
+&lt;h1&gt;Robot Store&lt;/h1&gt;
+
+&lt;p&gt;
+Encuentra los mejores robots
+para automatizar tus tareas.
+&lt;/p&gt;
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Robot Estudiante 3.png"
+            alt="Robot Estudiante 3">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+          LISTAS
+=========================== -->
+
+<section id="listas" class="card">
+
+    <div class="texto">
+
+        <h2>📋 Listas</h2>
+
+        <p>
+            HTML permite crear listas ordenadas (<strong>ol</strong>) y listas no
+            ordenadas (<strong>ul</strong>). Estas facilitan la organización de
+            información como categorías, características o pasos de un proceso.
+        </p>
+
+<pre><code>
+&lt;ul&gt;
+
+    &lt;li&gt;Robots&lt;/li&gt;
+
+    &lt;li&gt;Sensores&lt;/li&gt;
+
+    &lt;li&gt;Accesorios&lt;/li&gt;
+
+&lt;/ul&gt;
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Brazo AX-5.png"
+            alt="Brazo Robótico AX-5">
+
+    </div>
+
+</section>
+
+<section id="imagenes" class="card">
+
+    <div class="texto">
+
+        <h2>🖼️ Imágenes</h2>
+
+        <p>
+            La etiqueta <strong>img</strong> permite insertar imágenes dentro de una
+            página web mediante la ruta del archivo y el atributo <strong>alt</strong>,
+            el cual describe la imagen y mejora la accesibilidad. En Robot Store las
+            imágenes permiten mostrar cada robot disponible en el catálogo.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+<pre><code>
+&lt;img src="Imagenes/Sultan Dog.png"
+alt="Robot Sultan Dog"&gt;
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Sultan Dog.png"
+             alt="Robot Sultan Dog">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+            ENLACES
+=========================== -->
+
+<section id="enlaces" class="card">
+
+    <div class="texto">
+
+        <h2>🔗 Enlaces</h2>
+
+        <p>
+            La etiqueta <strong>a</strong> permite crear enlaces para navegar entre
+            páginas web o desplazarse hacia otras secciones del mismo documento,
+            mejorando la experiencia del usuario.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+<pre><code>
+&lt;a href="#css"&gt;
+
+Ir a la sección CSS
+
+&lt;/a&gt;
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Tanque T-250.png"
+             alt="Robot Tanque T-250">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+              CSS
+=========================== -->
+
+<section id="css" class="card">
+
+    <div class="texto">
+
+        <h2>🎨 ¿Qué es CSS?</h2>
+
+        <p>
+            CSS (<strong>Cascading Style Sheets</strong>) es el lenguaje utilizado para
+            definir el diseño y la presentación de una página web. Gracias a CSS,
+            Robot Store cuenta con colores corporativos, tipografía moderna, botones,
+            tarjetas de productos, efectos visuales y un diseño adaptable a diferentes
+            dispositivos.
+        </p>
+
+        <h3>Ejemplo</h3>
+
+<pre><code>
+.card{
+
+    border-radius:20px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+</code></pre>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/Limpiador R1.png"
+             alt="Robot Limpiador R1">
+
+    </div>
+
+</section>
+
+
+<!-- ==========================
+          CONCLUSIÓN
+=========================== -->
+
+<section id="conclusion" class="card">
+
+    <div class="texto">
+
+        <h2>✅ Conclusión</h2>
+
+        <p>
+            HTML proporciona la estructura y organización del contenido de una página
+            web, mientras que CSS permite mejorar su presentación mediante colores,
+            tipografías, espaciados y diseños responsivos. En este tutorial se utilizaron
+            ejemplos del proyecto <strong>Robot Store</strong> para demostrar cómo ambos
+            lenguajes trabajan conjuntamente en el desarrollo de interfaces web modernas,
+            funcionales y visualmente atractivas.
+        </p>
+
+    </div>
+
+    <div class="imagen">
+
+        <img src="Imagenes/robot catalogo.png"
+             alt="Catálogo Robot Store">
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- ==========================
+            FOOTER
+=========================== -->
+
+<footer>
+
+    <p>
+        🤖 Robot Store Academy | Tutorial HTML y CSS
+    </p>
+
+    <p>
+        Evidencia GA6-220501096-AA4-EV01 • SENA • 2026 • German David Castro
+    </p>
+
+</footer>
+
+</body>
+</html>
